@@ -1,0 +1,26 @@
+[
+  [
+    {
+      "id": "A",
+      "points": 90,
+      "valid": 0
+    },
+    {
+      "id": "B",
+      "points": 80,
+      "valid": 1
+    },
+    {
+      "id": "C",
+      "points": 80,
+      "valid": 1
+    }
+  ],
+  [
+    {
+      "id": "C",
+      "points": 80,
+      "seconds": 16
+    }
+  ]
+]
