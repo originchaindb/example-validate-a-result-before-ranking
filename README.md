@@ -1,6 +1,6 @@
 # Validate a result before ranking
 
-**Robotics competitions** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3709) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#validate-a-result-before-ranking)
+**Robotics competitions** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3709)
 
 **Which robot wins after review?** A contest has a high score that judges set aside and a tie between the two accepted runs. The leaderboard needs both a rule and a tie breaker.
 
